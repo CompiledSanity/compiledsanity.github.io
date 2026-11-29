@@ -1,5 +1,5 @@
 {
-   "LastUpdated": 1795776968,
+   "LastUpdated": 1795992968,
    "SPACEVOYEARTH": 1.58323,
    "SPACEVOYEXPLORER": 1.081448,
    "SPACEVOYGALAXY": 1.143904,
@@ -12,14 +12,14 @@
    "SpaceshipVoyagerUniverse": 2.563854,
    "metals": {
       "AUD": {
-         "goldPrice": 5543.81,
-         "platinumPrice": 2108.67,
-         "silverPrice": 67.56
+         "goldPrice": 5525.88,
+         "platinumPrice": 2063.1,
+         "silverPrice": 66.88
       },
       "USD": {
-         "goldPrice": 3696.51,
-         "platinumPrice": 1414.91,
-         "silverPrice": 45.03
+         "goldPrice": 3672.41,
+         "platinumPrice": 1378.19,
+         "silverPrice": 44.45
       }
    }
 }
